@@ -1,0 +1,348 @@
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: #f0f0f0;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: large;
+  font-weight: bold;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: rgb(51, 51, 51);
+}
+
+header h5 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: rgb(82, 57, 57);
+}
+
+header .socials {
+  margin: 0;
+  color: brown;
+}
+
+#links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#links a {
+  color: white;
+  text-decoration: none;
+  background-color: brown;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+#links a:hover {
+  background-color: rgb(120, 64, 64);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: brown;
+  gap: 4;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+.contact-links a,
+#contacts a {
+  color: white;
+  text-decoration: none;
+  background-color: rgb(51, 117, 56);
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.contact-links a:hover,
+#contacts a:hover {
+  opacity: 0.85;
+}
+
+.about {
+  padding: 10px;
+  gap: 4;
+  background-color: brown;
+  color: white;
+}
+.about:hover {
+  background-color: white;
+  color: brown;
+  border-radius: 4px;
+}
+.skills {
+  padding: 10px;
+  gap: 4;
+  background-color: brown;
+  color: white;
+}
+.skills:hover {
+  background-color: white;
+  color: brown;
+  border-radius: 4px;
+}
+.projects {
+  padding: 10px;
+  gap: 4;
+  background-color: brown;
+  color: white;
+}
+.projects:hover {
+  background-color: white;
+  color: brown;
+  border-radius: 4px;
+}
+.home {
+  padding: 10px;
+  gap: 4;
+  background-color: brown;
+  color: white;
+}
+.home:hover {
+  background-color: white;
+  color: brown;
+  border-radius: 4px;
+}
+
+#tagline {
+  font-style: oblique;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: x-large;
+}
+
+#about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#profile-pic {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+.bio {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: large;
+  line-height: 1.5;
+}
+
+#links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: brown;
+}
+
+#skills {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.skills-title {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: x-large;
+  color: brown;
+}
+
+#html,
+#css,
+#javascript {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
+
+#html:hover,
+#css:hover,
+#javascript:hover {
+  background-color: white;
+  color: brown;
+}
+
+#react,
+#nextjs,
+#firebase {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
+
+#react:hover,
+#nextjs:hover,
+#firebase:hover {
+  background-color: white;
+  color: brown;
+}
+
+#projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  padding: 32px 20px;
+  background-color: #f8f0e9;
+  color: rgb(51, 51, 51);
+}
+
+#projects > div {
+  width: min(420px, 100%);
+  background-color: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#projects > div img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+#projects > div h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: brown;
+  text-align: center;
+}
+
+#projects > div p {
+  margin: 0;
+  line-height: 1.6;
+  text-align: center;
+  color: rgb(82, 57, 57);
+}
+
+#projects > div button {
+  padding: 12px 24px;
+  border-radius: 999px;
+  background-color: brown;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#projects > div button:hover {
+  background-color: rgb(120, 64, 64);
+}
+
+#tailwindcss {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
+
+#tailwindcss:hover {
+  background-color: white;
+  color: brown;
+}
+
+#website {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
+
+#profile {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
+
+#website:hover,
+#profile:hover {
+  background-color: white;
+  color: brown;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: brown;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: white;
+  color: brown;
+}
+
+#contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+.reach {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: x-large;
+  color: rgb(255, 0, 0);
+}
+.email {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: large;
+  color: rgb(82, 57, 57);
+}
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: brown;
+}
+
+#css-project {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: brown;
+  color: white;
+  cursor: pointer;
+}
